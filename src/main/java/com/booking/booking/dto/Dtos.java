@@ -93,13 +93,13 @@ public class Dtos {
         @NotNull(message = "startTime is required")
         @Future(message = "startTime must be in the future")
         @JsonFormat(pattern = "yyyy-MM-dd'T'HH:mm:ss")
-        @Schema(example = "2026-05-10T09:00:00")
+        @Schema(type = "string", example = "2026-05-10T09:00:00")
         private LocalDateTime startTime;
 
         @NotNull(message = "endTime is required")
         @Future(message = "endTime must be in the future")
         @JsonFormat(pattern = "yyyy-MM-dd'T'HH:mm:ss")
-        @Schema(example = "2026-05-10T10:00:00")
+        @Schema(type = "string", example = "2026-05-10T10:00:00")
         private LocalDateTime endTime;
     }
 
